@@ -30,8 +30,8 @@
 ## 安裝
 
 ```bash
-git clone https://github.com/0xtaosu/apple-pim.git
-cd apple-pim
+git clone https://github.com/0xtaosu/apple-pim-skill.git
+cd apple-pim-skill
 ./apple-pim/install.sh
 ```
 
